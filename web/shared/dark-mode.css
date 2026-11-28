@@ -1,0 +1,105 @@
+/** based on rosepine moon. */
+
+[data-theme="dark"] {
+	color-scheme: dark;
+
+	--font-size-header: 2.5rem;
+	--font-size-h1: 2rem;
+	--font-size-h2: 1.35rem;
+	--font-size-h3: 1rem;
+	--font-size-base: 1rem;
+	--font-size-title: 1.35rem;
+	--font-size-light: 0.85rem;
+
+	--color-base: #191724;
+	--color-base-half-transparent: rgba(25, 23, 36, 0.6);
+	--color-text: #e0def4;
+	--color-text-light: #908caa;
+
+	--color-surface: #1f1d2e;
+	--color-overlay: #26233a;
+	--color-muted: #6e6a86;
+	--color-border: var(--color-muted);
+
+	--color-primary: #c4a7e7;
+	--color-primary-transparent: rgba(196, 167, 231, 0.6);
+	--color-primary-content: #191724;
+
+	--color-secondary: #9ccfd8;
+	--color-secondary-content: #e0def4;
+
+	--color-accent: #ebbcba;
+	--color-accent-shade: #d48887;
+	--color-accent-light: #f2d3d1;
+
+	--color-warn: #f6c177;
+
+	--highlight-color: rgba(196, 167, 231, 0.2);
+
+	--color-love: #eb6f92;
+	--color-gold: #f6c177;
+	--color-rose: #ebbcba;
+	--color-pine: #31748f;
+	--color-foam: #9ccfd8;
+	--color-iris: #c4a7e7;
+}
+
+/** mostly about softening the harsh lights of normal light mode.. */
+
+[data-theme="dark"] .main-container,
+[data-theme="dark"] .normal-container {
+	border: 1px solid var(--color-border);
+	background-color: rgba(31, 29, 46, 0.85);
+}
+
+[data-theme="dark"] .main-container::before {
+	box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+	opacity: 1;
+}
+
+[data-theme="dark"] h1,
+[data-theme="dark"] h2 {
+	text-shadow: none;
+	color: var(--color-primary);
+}
+
+[data-theme="dark"] h3 {
+	color: var(--color-secondary-content);
+}
+
+[data-theme="dark"] h1:hover {
+	text-shadow: 0 0 12px var(--color-primary-transparent);
+}
+
+[data-theme="dark"] .divider-vertical line,
+[data-theme="dark"] .divider-horizontal line {
+	stroke: var(--color-border);
+}
+
+[data-theme="dark"] button {
+	border: 1px solid var(--color-border);
+	background-color: var(--color-overlay);
+	color: var(--color-text);
+}
+
+[data-theme="dark"] button:hover {
+	background-color: var(--color-primary);
+	color: var(--color-primary-content);
+}
+
+[data-theme="dark"] a:link,
+[data-theme="dark"] a:visited {
+	color: var(--color-rose);
+}
+
+[data-theme="dark"] a:hover {
+	color: var(--color-foam);
+}
+
+[data-theme="dark"] #umbrella-background.loaded {
+	opacity: 0.4;
+}
+
+[data-theme="dark"] .sotd-main-container {
+	border: 1px solid var(--color-border);
+}

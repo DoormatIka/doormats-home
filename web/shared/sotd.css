@@ -15,7 +15,7 @@
 	background-color: var(--color-base-half-transparent);
 	box-sizing: border-box;
 	max-width: 40rem;
-	box-shadow: -1px 1px var(--color-text);
+	box-shadow: -4px 2px var(--color-primary-transparent);
 
 	transition:
 		transform 200ms ease-out,
@@ -30,5 +30,5 @@
 }
 
 .sotd-main-container:hover {
-	box-shadow: 5px -2px blueviolet;
+	box-shadow: 5px -2px var(--color-secondary-transparent);
 }

@@ -19,6 +19,7 @@
 	--color-primary-content: rgb(46 44 47);
 
 	--color-secondary: rgb(19 111 99);
+	--color-secondary-transparent: rgba(19, 111, 99, 0.6);
 	--color-secondary-content: rgb(243 232 238);
 
 	--color-accent: rgb(184 115 51); /* find a better color accent for this */
