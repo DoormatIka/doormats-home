@@ -20,8 +20,8 @@
 
 .cursor:nth-of-type(1) {
 	mix-blend-mode: hard-light;
-	width: calc(100dvw - 3rem);
-	height: calc(100dvw - 3rem);
+	width: 900px;
+	height: 900px;
 	opacity: 0.2;
 	background-color: var(--color-accent);
 	filter: blur(2px);
