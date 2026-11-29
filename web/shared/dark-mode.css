@@ -1,0 +1,112 @@
+/** based on Forest Ash Bamboo Midnight. */
+
+[data-theme="dark"] {
+	color-scheme: dark;
+
+	--font-size-header: 2.5rem;
+	--font-size-h1: 2rem;
+	--font-size-h2: 1.35rem;
+	--font-size-h3: 1rem;
+	--font-size-base: 1rem;
+	--font-size-title: 1.35rem;
+	--font-size-light: 0.85rem;
+
+	--color-base: #0f1512;
+	--color-base-half-transparent: rgba(15, 21, 18, 0.6);
+	--color-text: #d7e1d9;
+	--color-text-light: #7a8d80;
+
+	--color-surface: #15201b;
+	--color-overlay: #1c2a23;
+	--color-muted: #7a8d80;
+	--color-border: #2d5545;
+
+	--color-primary: #8ecfae;
+	--color-primary-transparent: rgba(142, 207, 174, 0.6);
+	--color-primary-content: #0f1512;
+
+	--color-secondary: #86c7c0;
+	--color-secondary-content: #d7e1d9;
+
+	--color-accent: #cc8a8a;
+	--color-accent-shade: #86a8ca;
+	--color-accent-light: #cc8a8a;
+
+	--color-warn: #c4b77e;
+
+	--highlight-color: rgba(142, 207, 174, 0.2);
+
+	--color-love: #cc8a8a;
+	--color-gold: #c4b77e;
+	--color-rose: #d7a4a4;
+	--color-pine: #2f7b5d;
+	--color-foam: #86c7c0;
+	--color-iris: #ab97cf;
+}
+
+/** mostly about softening the harsh lights of normal light mode.. */
+
+[data-theme="dark"] .main-container,
+[data-theme="dark"] .normal-container {
+	border: 1px solid var(--color-border);
+	background-color: rgba(21, 32, 27, 0.85);
+}
+
+[data-theme="dark"] .main-container::before {
+	box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+	opacity: 1;
+}
+
+[data-theme="dark"] h1,
+[data-theme="dark"] h2 {
+	text-shadow: none;
+	color: var(--color-primary);
+}
+
+[data-theme="dark"] h3 {
+	color: var(--color-secondary-content);
+}
+
+[data-theme="dark"] .divider-vertical line,
+[data-theme="dark"] .divider-horizontal line {
+	stroke: var(--color-border);
+}
+
+[data-theme="dark"] button {
+	border: 1px solid var(--color-border);
+	background-color: var(--color-overlay);
+	color: var(--color-text);
+}
+
+[data-theme="dark"] button:hover {
+	background-color: var(--color-primary);
+	color: var(--color-primary-content);
+}
+
+[data-theme="dark"] a:link,
+[data-theme="dark"] a:visited {
+	/* Using the muted sage/green from the theme for links */
+	color: var(--color-accent-light);
+}
+
+[data-theme="dark"] a:hover {
+	color: var(--color-secondary);
+}
+
+[data-theme="dark"] #umbrella-background.loaded {
+	opacity: 0.4;
+}
+
+[data-theme="dark"] .sotd-main-container {
+	border: 1px solid var(--color-border);
+}
+
+[data-theme="dark"] .cursor:nth-of-type(1) {
+	background-color: var(--color-primary);
+}
+[data-theme="dark"] .cursor:nth-of-type(2) {
+	background-color: var(--color-accent-shade);
+}
+[data-theme="dark"] .cursor:nth-of-type(3) {
+	background-color: var(--color-muted);
+}

@@ -54,6 +54,10 @@ header {
 	flex-direction: row;
 	justify-content: space-between;
 }
+.nav.header {
+	gap: 0.2rem;
+	justify-content: start;
+}
 
 /* //////////////// BREADCRUMB ////////////////// */
 
@@ -85,22 +89,22 @@ header {
 	white-space: nowrap; /* keep each crumb on one line */
 }
 
-#maximize-btn .icon-max,
-#maximize-btn .icon-min {
+.header-btn .icon-max,
+.header-btn .icon-min {
 	transition: opacity 0.2s ease;
 }
-#maximize-btn .icon-min,
-#maximize-btn[aria-pressed="true"] .icon-max {
+.header-btn .icon-min,
+.header-btn[aria-pressed="true"] .icon-max {
 	opacity: 0;
 }
-#maximize-btn[aria-pressed="true"] .icon-min {
+.header-btn[aria-pressed="true"] .icon-min {
 	opacity: 1;
 }
-#maximize-btn {
+.header-btn {
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;
 }
-#maximize-btn svg {
+.header-btn svg {
 	display: block; /* no baseline gap */
 }

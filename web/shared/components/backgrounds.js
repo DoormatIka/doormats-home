@@ -29,21 +29,28 @@ async function createBackgroundStage(src) {
 	const cursors = Array.from(document.getElementsByClassName("cursor"));
 	umbrellaBg.classList.remove("loaded");
 
+	let isCancelled = false;
 	const img = new Image();
 
-	await new Promise(
-		/** @param {(value?: any) => void} resolve */ (resolve) => {
-			img.addEventListener("load", () => resolve(), { once: true });
-			img.addEventListener("error", () => resolve(), { once: true });
-			img.src = src;
-		},
-	);
+	img.onload = () => {
+		if (isCancelled) return;
 
-	requestAnimationFrame(() => umbrellaBg.classList.add("loaded"));
+		umbrellaBg.replaceChildren(img);
+
+		requestAnimationFrame(() => {
+			umbrellaBg.classList.add("loaded");
+		});
+	};
+	img.onerror = () => {
+		if (isCancelled) return;
+		console.error(`Failed to load background image: ${src}`);
+	};
+	img.src = src;
+
 	hideCursors(cursors);
-	umbrellaBg.replaceChildren(img);
 
 	return () => {
+		isCancelled = true;
 		umbrellaBg.classList.remove("loaded");
 		showCursors(cursors);
 	};
