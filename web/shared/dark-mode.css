@@ -90,7 +90,7 @@
 }
 
 [data-theme="dark"] a:hover {
-	color: var(--color-secondary); /* Teal hover */
+	color: var(--color-secondary);
 }
 
 [data-theme="dark"] #umbrella-background.loaded {

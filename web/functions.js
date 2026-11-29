@@ -16,3 +16,18 @@ const btn = /** @type {HTMLButtonElement?} */ (
 	document.querySelector("#maximize-btn")
 );
 btn?.addEventListener("click", onMaximize);
+
+function onThemeToggle() {
+	const btn = document.querySelector("#theme-toggle");
+	if (btn === null) return;
+
+	const root = document.documentElement;
+	const next = root.dataset.theme === "dark" ? "light" : "dark";
+	root.dataset.theme = next;
+	localStorage.setItem("theme", next);
+}
+
+const themeBtn = /** @type {HTMLButtonElement?} */ (
+	document.querySelector("#theme-toggle")
+);
+themeBtn?.addEventListener("click", onThemeToggle);
