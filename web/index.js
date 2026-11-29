@@ -139,6 +139,10 @@ function addAllHooks(folder, files) {
 	);
 }
 
+const theme = localStorage.getItem("theme") || "light";
+const root = document.documentElement;
+root.dataset.theme = theme;
+
 addAllHooks("/shared/components/hooks/", [
 	"breadcrumbs.js",
 	"random.js",
