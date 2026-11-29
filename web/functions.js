@@ -24,7 +24,6 @@ function onThemeToggle() {
 	const root = document.documentElement;
 	const next = root.dataset.theme === "dark" ? "light" : "dark";
 	const boolNext = String(next === "dark" ? true : false);
-	console.log(boolNext);
 	btn.setAttribute("aria-pressed", boolNext);
 	root.dataset.theme = next;
 	localStorage.setItem("theme", next);
