@@ -20,8 +20,8 @@
 
 .cursor:nth-of-type(1) {
 	mix-blend-mode: hard-light;
-	width: calc(100dvw - 3rem);
-	height: calc(100dvw - 3rem);
+	width: 900px;
+	height: 900px;
 	opacity: 0.2;
 	background-color: var(--color-accent);
 	filter: blur(2px);
@@ -76,4 +76,25 @@
 
 .scrollbar {
 	padding-left: 8px;
+}
+
+#umbrella-background {
+	position: fixed;
+	inset: 0;
+	z-index: -20;
+
+	opacity: 0;
+	transition: opacity 0.6s cubic-bezier(0.33, 1, 0.68, 1);
+}
+#umbrella-background video,
+#umbrella-background img {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+#umbrella-background.loaded {
+	opacity: 1;
 }
