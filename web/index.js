@@ -118,7 +118,7 @@ function notFound() {
 const router = new HashRouter();
 
 router.add("index", pageRoute("room", { file: "room.html" }));
-router.add("about", pageRoute("about"));
+router.add("about", pageRoute("about", { file: "index.html", maxDepth: 10 }));
 router.add("shrine", pageRoute("shrine"));
 router.add("todo", pageRoute("todo"));
 router.add("notFound", notFound());
