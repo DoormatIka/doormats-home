@@ -17,20 +17,35 @@ const btn = /** @type {HTMLButtonElement?} */ (
 );
 btn?.addEventListener("click", onMaximize);
 
+/** @type {string[]} */
+const themes = ["light", "dark", "evergreen"];
+
+/** @returns {string} */
+function currentTheme() {
+	const theme = document.documentElement.dataset.theme;
+	return theme !== undefined && themes.includes(theme) ? theme : "light";
+}
+
+/** @param {HTMLButtonElement} btn */
+function syncThemeButton(btn) {
+	btn.setAttribute("aria-pressed", String(currentTheme() !== "light"));
+}
+
 function onThemeToggle() {
-	const btn = document.querySelector("#theme-toggle");
+	const btn = /** @type {HTMLButtonElement?} */ (
+		document.querySelector("#theme-toggle")
+	);
 	if (btn === null) return;
 
 	const root = document.documentElement;
-	const next = root.dataset.theme === "dark" ? "light" : "dark";
-	const boolNext = String(next === "dark" ? true : false);
-	console.log(boolNext);
-	btn.setAttribute("aria-pressed", boolNext);
+	const next = themes[(themes.indexOf(currentTheme()) + 1) % themes.length];
 	root.dataset.theme = next;
 	localStorage.setItem("theme", next);
+	syncThemeButton(btn);
 }
 
 const themeBtn = /** @type {HTMLButtonElement?} */ (
 	document.querySelector("#theme-toggle")
 );
+if (themeBtn) syncThemeButton(themeBtn);
 themeBtn?.addEventListener("click", onThemeToggle);

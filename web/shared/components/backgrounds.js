@@ -63,4 +63,8 @@ export const stages = {
 		await createBackgroundStage(
 			"/shared/images/shrine/Perfect Cherry Blossom - Stage 5 Background.webp",
 		),
+	waltz_night: async () =>
+		await createBackgroundStage(
+			"/shared/images/mapping/waltz-of-the-night/bg.webp",
+		),
 };
